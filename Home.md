@@ -1,3 +1,4 @@
+可以参考这里新建项目https://segmentfault.com/a/1190000006992567
 有了sass和compass，前端真的是省了好多事，很多都可以交给compass进行自动化，比如说生成雪碧图等。现在，讲解一下如何使用compass生成雪碧图。demo地址点击预览
 
 环境
@@ -65,4 +66,4 @@ ul li {
 
 
 
-------根目录下执行关键命令compass compilee
+------根目录下执行关键命令compass compile
